@@ -416,27 +416,6 @@ img[src="assets/dinan.webp"]{
   background:#f1f5f9;
 }
 
-.location-section{
-  margin-top:80px;
-  padding:40px;
-  background:white;
-  border-radius:30px;
-  box-shadow:0 10px 30px rgba(0,0,0,0.05);
-}
-
-.map{
-  margin-top:50px;
-  border-radius:25px;
-  overflow:hidden;
-}
-
-.map iframe{
-  width:100%;
-  height:450px;
-  border:0;
-  border-radius:30px;
-}
-
 
 /* ================= FOOTER ================= */
 footer{
